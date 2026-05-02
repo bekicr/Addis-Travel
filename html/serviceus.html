@@ -3,140 +3,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Service</title>
-    <link rel="stylesheet" href="../css/service.css">
-
+    <meta name="description" content="Ethio Tour services — city tours, cultural walks, day trips, private guides, and custom itineraries in Ethiopia.">
+    <title>Services | Ethio Tour</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../script.js" defer></script>
 </head>
 <body>
-    <header>
-        <a class="text" href="../index.html">Ethio tour</a>
-        <nav>
-            <ul class="navlink">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="aboutus.html">About us</a></li>
-                <li><a href="Booking.html">Booking</a></li>
-                <li><a href="place.html">Gallery</a></li>
-                <li><a href="contactus.html">contact us</a></li>
-            </ul>
-        </nav>
-        <a href="html/contactus.html" class="about-btn"><button>Contact</button></a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.html" aria-label="Ethio Tour home">
+                <span class="brand-mark">ET</span>
+                <span>Ethio Tour</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="place.html">Tours</a></li>
+                    <li class="nav-dropdown">
+                        <button class="nav-dropdown__trigger" type="button" aria-haspopup="true" aria-expanded="false">
+                            Categories
+                            <span class="nav-dropdown__chev" aria-hidden="true">▾</span>
+                        </button>
+                        <ul class="nav-dropdown__menu" aria-label="Tour categories">
+                            <li><a href="../category.php">All categories</a></li>
+                            <li><a href="../category.php?category=city">City tours</a></li>
+                            <li><a href="../category.php?category=coffee-culture">Coffee &amp; culture</a></li>
+                            <li><a href="../category.php?category=museums-history">Museums &amp; history</a></li>
+                            <li><a href="../category.php?category=nature-parks">Nature &amp; parks</a></li>
+                            <li><a href="../category.php?category=private">Private tours</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="serviceus.html" aria-current="page">Services</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a class="header-cta" href="booking.html">Book Your Tour</a>
+        </div>
     </header>
-    <div class="cont">
-        <h1>OUR SERVICE</h1>
-        <div class="content">
-            <h2>Tour Packages</h2>
-            <p>Experience Ethiopia on your 
-                terms with our customized tour packages. 
-                Whether you're interested in exploring ancient 
-                historical sites, trekking through scenic mountain
-                 ranges, or encountering diverse wildlife, we design
-                  personalized itineraries to match
-                 your interests and preferences.</p>
-                 <button><a href="place.html">Learn More</a></button>
+
+    <main>
+        <section class="page-hero page-hero--services">
+            <div class="page-hero__content reveal">
+                <p class="eyebrow">What we do</p>
+                <h1>Services built around your time, your pace, and your interests.</h1>
+                <p>Pick a ready-made tour, or ask for a custom plan. We’ll recommend the best route and handle the details.</p>
+                <div class="hero__actions">
+                    <a class="btn btn--primary" href="booking.html">Book a Tour</a>
+                    <a class="btn btn--light" href="place.html">View Tours</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section__heading reveal">
+                <p class="eyebrow">Services</p>
+                <h2>Everything you need for a smooth Addis Ababa experience.</h2>
+                <p>From city highlights to day trips, we keep planning clear and the day enjoyable.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card reveal tilt-card">
+                    <h3>City tours</h3>
+                    <p>Museums, viewpoints, markets, and classic Addis stops — designed for first-time visitors.</p>
+                    <div class="card-actions">
+                        <a class="btn btn--secondary btn--small" href="../category.php?category=city">Browse</a>
+                        <a class="btn btn--outline btn--small" href="booking.html">Book</a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal tilt-card">
+                    <h3>Coffee &amp; culture walks</h3>
+                    <p>Traditional coffee experiences, local street life, and cultural stories with a friendly guide.</p>
+                    <div class="card-actions">
+                        <a class="btn btn--secondary btn--small" href="../category.php?category=coffee-culture">Browse</a>
+                        <a class="btn btn--outline btn--small" href="booking.html">Book</a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal tilt-card">
+                    <h3>Museums &amp; history</h3>
+                    <p>Heritage-focused tours that connect landmarks with real context and local perspective.</p>
+                    <div class="card-actions">
+                        <a class="btn btn--secondary btn--small" href="../category.php?category=museums-history">Browse</a>
+                        <a class="btn btn--outline btn--small" href="booking.html">Book</a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal tilt-card">
+                    <h3>Nature escapes &amp; day trips</h3>
+                    <p>Fresh air and scenery outside Addis — ideal when you want a full-day change of pace.</p>
+                    <div class="card-actions">
+                        <a class="btn btn--secondary btn--small" href="../category.php?category=nature-parks">Browse</a>
+                        <a class="btn btn--outline btn--small" href="booking.html">Book</a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal tilt-card">
+                    <h3>Private guiding</h3>
+                    <p>Personal pickup, flexible timing, and tour pacing tailored to couples, families, or solo travelers.</p>
+                    <div class="card-actions">
+                        <a class="btn btn--secondary btn--small" href="../category.php?category=private">Browse</a>
+                        <a class="btn btn--outline btn--small" href="booking.html">Book</a>
+                    </div>
+                </article>
+
+                <article class="service-card reveal tilt-card">
+                    <h3>Custom itineraries</h3>
+                    <p>Tell us your interests and available time — we’ll recommend the best plan and tour options.</p>
+                    <div class="card-actions">
+                        <a class="btn btn--secondary btn--small" href="contactus.html">Ask us</a>
+                        <a class="btn btn--outline btn--small" href="booking.html">Book</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section--soft">
+            <div class="section__heading reveal">
+                <p class="eyebrow">Featured tours</p>
+                <h2>Popular picks you can book today</h2>
+                <p>These are some of our most requested tours. See details and book in minutes.</p>
+            </div>
+            <div class="tour-grid" data-tour-grid data-limit="3"></div>
+            <div class="section-action reveal">
+                <a class="btn btn--secondary" href="place.html">View All Tours</a>
+            </div>
+        </section>
+
+        <section class="booking-strip reveal">
+            <div>
+                <p class="eyebrow">Ready when you are</p>
+                <h2>Book your Addis Ababa tour in under a minute.</h2>
+            </div>
+            <div class="booking-strip__actions">
+                <a class="btn btn--primary" href="booking.html">Book Your Tour</a>
+                <a class="btn btn--outline" href="contactus.html">Ask a Question</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <a class="brand brand--footer" href="../index.html">
+                    <span class="brand-mark">ET</span>
+                    <span>Ethio Tour</span>
+                </a>
+                <p>Professional Addis Ababa tours, day trips, and custom Ethiopia travel planning.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="place.html">Tours</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:tourandtravel@gmail.com">tourandtravel@gmail.com</a></li>
+                    <li><a href="tel:+251911223344">+251 911 223 344</a></li>
+                    <li>Asella, Ethiopia</li>
+                </ul>
+            </div>
         </div>
-   
-    <div class="content">
-        <div class="picture">
-            <img src="../photo/p12.jpg" alt="">
-        </div>
-    </div>
-    <div class="content">
-        <h2>Cultural Tours</h2>
-        <p>Embark on immersive cultural tours to uncover 
-            the vibrant traditions, music, dance, and cuisine 
-            of Ethiopia's diverse ethnic groups. Visit UNESCO
-             World Heritage Sites, attend colorful festivals, 
-             and engage with local communities to gain insight
-             into the country's rich heritage.</p>
-             <button><a href="place.html">Learn More</a></button>
-    </div>
+        <p class="copyright">&copy; 2026 Ethio Tour. All rights reserved.</p>
+    </footer>
 
-<div class="content">
-    <div class="picture">
-        <img src="../photo/p20.jpg" alt="cultural dance">
-    </div>
-</div>
-<div class="content">
-    <h2>Historical Expeditions</h2>
-    <p>Journey through Ethiopia's
-         storied past with our historical
-          expeditions. Explore ancient ruins, 
-          monolithic churches, and royal castles
-           dating back centuries. From the rock-hewn
-            churches of Lalibela to the obelisks of 
-            Axum, delve into the fascinating
-         history of the cradle of civilization.</p>
-         <button><a href="place.html">Learn More</a></button>
-</div>
-
-<div class="content">
-<div class="picture">
-    <img src="../photo/p18.jpg" alt="">
-</div>
-</div>
-<div class="content">
-    <h2>Adventure Travel</h2>
-    <p>Look no further than our adventure travel 
-        offerings. Trek across the Simien Mountains, 
-        one of Africa's most breathtaking landscapes, or embark on a thrilling safari to spot endemic wildlife in their natural habitat. From hiking and biking to white-water rafting, there's 
-        no shortage of excitement in Ethiopia.</p>
-        <button><a href="place.html">Learn More</a></button>
-</div>
-<div class="content">
-<div class="picture">
-    <img src="../photo/p17.jpg" alt="biking photo">
-</div>
-</div>
-<div class="content">
-    <h2>Eco-Tourism</h2>
-    <p>Experience the natural beauty of Ethiopia
-         while promoting sustainable tourism
-          practices. Our eco-tours take you off the
-           beaten path to explore pristine landscapes, national parks, and biodiversity hotspots. Engage in conservation efforts, support local communities, and
-         leave a positive impact on the environment.</p>
-         <button><a href="place.html">Learn More</a></button>
-</div>
-<div class="content">
-<div class="picture">
-    <img src="../photo/p16.jpg" alt="wildlife">
-</div>
-</div>
-<div class="content">
-    <h2>Group Travel</h2>
-    <p>Travel with like-minded adventurers 
-        on our group tours. Join small-group
-         expeditions led by experienced guides
-          to explore Ethiopia's top attractions 
-          and hidden gems. Share unforgettable moments, 
-          forge new friendships, and create lasting memories together.
-
-    </p>
-    <button><a href="place.html">Learn More</a></button>
-</div>
-<div class="content">
-<div class="picture">
-    <img src="../photo/p19.jpg" alt="group travel">
-</div>
-</div>
-<div class="content">
-    <h2>Transportation and Accommodation</h2>
-    <p>We provide hassle-free transportation 
-        and accommodation arrangements tailored 
-        to your needs and budget. Whether you prefer
-         luxury hotels, boutique lodges, or cozy 
-         guesthouses, we ensure comfortable 
-         accommodations and reliable
-         transportation throughout your journey..
-
-    </p>
-    <button><a href="place.html">Learn More</a></button>
-</div>
-<div class="content">
-<div class="picture">
-    <img src="../photo/p13.jpg" alt="Transportation">
-</div>
-</div>
-</div>
-
+    <a class="whatsapp-float" href="#" data-whatsapp target="_blank" rel="noopener" aria-label="Book on WhatsApp">WA</a>
 </body>
 </html>

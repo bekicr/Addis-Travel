@@ -3,92 +3,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Booking </title>
-    <link rel="stylesheet" href="../css/booking.css">
-   
+    <meta name="description" content="Request an Addis Ababa tour booking with your tour, date, group size, and contact details.">
+    <title>Book Your Tour | Ethio Tour</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../script.js" defer></script>
 </head>
 <body>
-   <div class="bookingcont">
-    <div class="bookingtext">
-        <h2 class="heading">BOOKING </h2>
-        <h3 class="bookingtype">travel with us </h3>
-        <p>you enjoy your journey</p>
-        <p> in ethiopia</p>
-        <h3 class="bookingtype">travel to ethiopia </h3>
-        <p>Ethiopia a land of origin</p>
-        <p></p>
-        <hr>
-        <h4 class="bookingphone">Call us: +251911223344</h4>
-        <h4 class="bookingphone">telegram: @tourandtravel</h4>
-        <h5 class="bookingaddress">ETHIOPIA/ASSELA</h5>
-    </div>
-    <div class="booking-form">
-        <form action="../index.html">
-            <h2 class="headingform">BOOKING ONLINE</h2>
-            <div class="formfield">
-                <p>your name</p>
-                <input type="text" name="text" id="" placeholder="your name" required>
-                <p>your email</p>
-                <input type="email" name="email" id="" placeholder="your email" required>
-                <p>Date</p>
-                <input type="date" name="date" id="" required>
-                <p>Time</p>
-                <input type="time" name="time" id="" required>
-                <p>Bank Account</p>
-                <select name="select" id="" required>
-                    <option value="1">Awash bank</option>
-                    <option value="2">Commericial bank</option>
-                    <option value="3">Abisiniya bank</option>
-                    <option value="4">Dashen nank</option>
-                    <option value="5">Oromia international bank</option>
-                    <option value="6"> other</option>
-                </select>
-                <p>your account number</p>
-                <input type="number" placeholder="your bank account" required>
-            
-            </div>
-            <button class="btn">Submit</button>
-        </form>
-    </div>
-
-   </div>
-   <!--footer html start-->
-  <footer>
-    <div class="footer">
-      <div class="container1">
-        <div class="row">
-          <div class="footer-col-3">
-            <h3>CONTENT</h3>
-            <ul>
-              <li><a href="./index.html">Home</a></li>
-         <li><a href="aboutus.html">About us</a></li>
-         <li><a href="service.html">service us</a></li>
-         <li><a href="place.html">gallery</a></li>
-         <li><a href="contactus.html">contact us</a></li>
-       
-            </ul>
-          </div>
-          
-        <div class="footer-col-3">
-          <h2 class="quicklink-heading">CONTACT US</h2>
-          <ul class="get-in-touch">
-            <li><i class="fa fa-envelope-o" aria-hidden="true"></i> E-MAIL:<a href="#" class="footer-e-mail"> Ethiotourandtravel@gmail.com</a></li>
-            <li><i class="fa fa-fax" aria-hidden="true"></i> CONTACT NO.: <a href="#">+251911223344</a></li>
-            <li><i class="fa fa-globe" aria-hidden="true"></i> TELEGRAM:<a href="#" class="footer-website">@ethiotourandtravel</a></li>
-          </ul>
-          <ul class="social-media">
-            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
-            <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
-            <li><a href="#"><i class="fa fa-telegram" title="telegram"></i></a></li>
-            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
-          </ul>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.php" aria-label="Ethio Tour home">
+                <span class="brand-mark">ET</span>
+                <span>Ethio Tour</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.php">Home</a></li>
+                    <li><a href="place.html">Tours</a></li>
+                    <li><a href="../category.php">Categories</a></li>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="serviceus.html">Services</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a class="header-cta" href="booking.html" aria-current="page">Book Your Tour</a>
         </div>
-      </div>
-        <hr />
-        <p class="copyright">Copyright &copy; 2024 - TOUR AND TRAVEL </p>
-    </div>
-  </div>
-  </footer>
-  
+    </header>
+
+    <main>
+        <section class="page-hero page-hero--booking">
+            <div class="page-hero__content reveal">
+                <p class="eyebrow">Booking request</p>
+                <h1>Tell us when you want to travel.</h1>
+                <p>Submit your preferred tour, date, and group size. We will contact you to confirm availability, pickup details, and final pricing.</p>
+            </div>
+        </section>
+
+        <section class="section booking-layout">
+            <aside class="booking-info reveal">
+                <h2>Fast support before you book</h2>
+                <p>Prefer a quick message? Send us your date and tour choice on WhatsApp and we will help you plan the details.</p>
+                <ul class="check-list">
+                    <li>Private and small-group options</li>
+                    <li>Flexible pickup in Addis Ababa</li>
+                    <li>Custom routes available</li>
+                </ul>
+                <a class="btn btn--secondary" href="#" data-whatsapp target="_blank" rel="noopener">Chat on WhatsApp</a>
+            </aside>
+
+            <form class="form-card reveal" id="bookingForm" data-validate="booking" action="../submit_booking.php" method="post" novalidate>
+                <h2>Book Your Tour</h2>
+                <p class="form-intro">Required fields are marked with an asterisk.</p>
+
+                <div class="field">
+                    <label for="tour">Tour *</label>
+                    <select id="tour" name="tour" required>
+                        <option value="">Select a tour</option>
+                    </select>
+                    <small class="field-error" data-error-for="tour"></small>
+                </div>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Full name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required minlength="2">
+                        <small class="field-error" data-error-for="name"></small>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                        <small class="field-error" data-error-for="email"></small>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="phone">Phone or WhatsApp *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+251 911 223 344" autocomplete="tel" required>
+                        <small class="field-error" data-error-for="phone"></small>
+                    </div>
+                    <div class="field">
+                        <label for="travel_date">Travel date *</label>
+                        <input type="date" id="travel_date" name="travel_date" required>
+                        <small class="field-error" data-error-for="travel_date"></small>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="people">People *</label>
+                        <input type="number" id="people" name="people" min="1" max="30" value="1" required>
+                        <small class="field-error" data-error-for="people"></small>
+                    </div>
+                    <div class="field">
+                        <label for="pickup">Pickup area</label>
+                        <input type="text" id="pickup" name="pickup" placeholder="Hotel, airport, or area">
+                        <small class="field-error" data-error-for="pickup"></small>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="message">Extra details</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us about timing, interests, or special requests."></textarea>
+                    <small class="field-error" data-error-for="message"></small>
+                </div>
+
+                <div class="honeypot" aria-hidden="true">
+                    <label for="website">Website</label>
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+
+                <button class="btn btn--primary btn--full" type="submit">Send Booking Request</button>
+                <p class="form-status" data-form-status aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <a class="brand brand--footer" href="../index.php">
+                    <span class="brand-mark">ET</span>
+                    <span>Ethio Tour</span>
+                </a>
+                <p>Professional Addis Ababa tours, day trips, and custom Ethiopia travel planning.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../category.php">Categories</a></li>
+                    <li><a href="place.html">Tours</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:tourandtravel@gmail.com">tourandtravel@gmail.com</a></li>
+                    <li><a href="tel:+251911223344">+251 911 223 344</a></li>
+                    <li>Asella, Ethiopia</li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Ethio Tour. All rights reserved.</p>
+    </footer>
+
+    <a class="whatsapp-float" href="#" data-whatsapp target="_blank" rel="noopener" aria-label="Book on WhatsApp">WA</a>
 </body>
 </html>

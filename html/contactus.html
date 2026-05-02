@@ -3,124 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-.contact-section {
-max-width: 50px;
-margin: auto;
-background-color: #f2f2f2;
-padding: 20px;
-border-radius: 5px;
-box-shadow: 2px 5px rgba(0,0,0,0,1);
-}
-h2 {
-text-align: center;
-color: #333;
-}
-input{
-  text-align: center;
-  hover:tomato;
-}
-form {
-display: flex;
-flex-direction:column;
-}
-label {
-margin-top: 10px;
-font-weight: bold;
-}
-input,
-textarea {
-padding: 15px;
-margin-bottom: 10px;
-border-radius: 3px;
-border: 1px solid #ccc;
-
-}
-input [type="submit"]:hover {
-background-color: #45a049;
-}
-.contact-section {
-max-width: 500px;
-margin: auto;
-background-color: rgb(54, 132, 77); / * Set the desired background color */
-padding: 20px;
-border-radius: 5px;
-box-shadow: 2px 5px rgba(0,
-0, 0, 0.l);
-}
-.menu{
-  padding-top: 60px;
-  padding-left: 10px;
-  padding-bottom: 10px;
-  padding-right: 10px;
-  background: rgb(0, 140, 255);
-  height: 64px;
-}
-a{
-  padding: 29px;
-  height: 18px;
-}
-div{
-  max-width: 500px;
-  
-}
-a:hover{
-  color: rgb(255, 255, 255);
-  background: #00993b;
-  height: 19px;
-  border-radius: 90%;
-}
-body{
-  border: 3px solid;
-  background-color: #2d9921;
-}
-li{
-  display: inline-block;
- padding: 20PX;
-  padding: 20px;
-  padding-left: 18PX;
-}
-    </style>
+    <meta name="description" content="Contact Ethio Tour for Addis Ababa tour questions, custom travel plans, and booking support.">
+    <title>Contact Ethio Tour | Addis Ababa Tour Support</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../script.js" defer></script>
 </head>
 <body>
-    <div style="background:#115499;height: 60px;position: fixed;width: 100%;">
-        <marquee style="color: white;padding-top: 18px;font-size: 25px;">TOUR AND TRAVEL</marquee> 
-       </div>
-       <div class="main">
-     <div class="navbar">
-     <div class="icon">
-     </div>
-     </div>
-       </div>
-    <div class="menu">
-        <div class="sn">
-      <ul>
-      <li><a href="../index.html">HOME</a></li>
-      <li><a href="aboutus.html">ABOUT US</a></li>
-      <li><a href="booking.html">BOOKING</a></li>
-      <li><a href="contactus.html">CONTACT US</a></li>
-      <li><a href="place.html"> GALLERY</a></li>
-      
-      </ul>
-      </div>
-      </div>
-    <div class="contact-section">
-        <form id="contact-form">
-          <label style="background:#215699;"><h2 style="color:white;"> contactus</h2></label>
-          <label for="name">Name:</label>
-          <input type="text" id="name" name="name" required>
-          
-          <label for="email">Email:</label>
-          <input type="email" id="email" name="email" required>
-      
-          <label for="phone number">phone number:</label>
-          <input type="phone number" id="phone number" name="phone number" required>
-      
-          <label for="location">location:</label>
-          <textarea id="location" name="location" required></textarea>
-          <input type="submit"value="submit"style="background: #129932;color: white;">
-        </form>
-      </div>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.php" aria-label="Ethio Tour home">
+                <span class="brand-mark">ET</span>
+                <span>Ethio Tour</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.php">Home</a></li>
+                    <li><a href="place.html">Tours</a></li>
+                    <li><a href="../category.php">Categories</a></li>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="serviceus.html">Services</a></li>
+                    <li><a href="contactus.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+            <a class="header-cta" href="booking.html">Book Your Tour</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero page-hero--contact">
+            <div class="page-hero__content reveal">
+                <p class="eyebrow">Contact us</p>
+                <h1>Ask about tours, timing, pickup, or custom routes.</h1>
+                <p>We respond quickly and help you choose the right Addis Ababa experience for your schedule.</p>
+            </div>
+        </section>
+
+        <section class="section contact-layout">
+            <div class="contact-panel reveal">
+                <h2>Reach us directly</h2>
+                <div class="contact-list">
+                    <a href="tel:+251911223344">
+                        <span>Phone</span>
+                        +251 911 223 344
+                    </a>
+                    <a href="mailto:tourandtravel@gmail.com">
+                        <span>Email</span>
+                        tourandtravel@gmail.com
+                    </a>
+                    <a href="#" data-whatsapp target="_blank" rel="noopener">
+                        <span>WhatsApp</span>
+                        Message us now
+                    </a>
+                </div>
+                <p class="muted">Office base: Asella, Ethiopia. Addis Ababa pickups are available for booked tours.</p>
+            </div>
+
+            <form class="form-card reveal" id="contactForm" data-validate="contact" novalidate>
+                <h2>Send a Message</h2>
+                <p class="form-intro">For confirmed bookings, use the booking form so we receive your travel date and group size.</p>
+
+                <div class="field">
+                    <label for="contact_name">Name *</label>
+                    <input type="text" id="contact_name" name="contact_name" autocomplete="name" required minlength="2">
+                    <small class="field-error" data-error-for="contact_name"></small>
+                </div>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="contact_email">Email *</label>
+                        <input type="email" id="contact_email" name="contact_email" autocomplete="email" required>
+                        <small class="field-error" data-error-for="contact_email"></small>
+                    </div>
+                    <div class="field">
+                        <label for="contact_phone">Phone</label>
+                        <input type="tel" id="contact_phone" name="contact_phone" autocomplete="tel">
+                        <small class="field-error" data-error-for="contact_phone"></small>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="contact_message">Message *</label>
+                    <textarea id="contact_message" name="contact_message" rows="5" required placeholder="How can we help?"></textarea>
+                    <small class="field-error" data-error-for="contact_message"></small>
+                </div>
+
+                <button class="btn btn--primary btn--full" type="submit">Send Message</button>
+                <p class="form-status" data-form-status aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <a class="brand brand--footer" href="../index.php">
+                    <span class="brand-mark">ET</span>
+                    <span>Ethio Tour</span>
+                </a>
+                <p>Professional Addis Ababa tours, day trips, and custom Ethiopia travel planning.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../category.php">Categories</a></li>
+                    <li><a href="place.html">Tours</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:tourandtravel@gmail.com">tourandtravel@gmail.com</a></li>
+                    <li><a href="tel:+251911223344">+251 911 223 344</a></li>
+                    <li>Asella, Ethiopia</li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Ethio Tour. All rights reserved.</p>
+    </footer>
+
+    <a class="whatsapp-float" href="#" data-whatsapp target="_blank" rel="noopener" aria-label="Book on WhatsApp">WA</a>
 </body>
 </html>

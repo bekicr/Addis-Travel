@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View Addis Ababa tour details, highlights, price, duration, and booking options.">
+    <title>Tour Details | Ethio Tour</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="../index.php" aria-label="Ethio Tour home">
+                <span class="brand-mark">ET</span>
+                <span>Ethio Tour</span>
+            </a>
+            <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.php">Home</a></li>
+                    <li><a href="../category.php">Categories</a></li>
+                    <li><a href="place.html" aria-current="page">Tours</a></li>
+                    <li><a href="aboutus.html">About</a></li>
+                    <li><a href="serviceus.html">Services</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a class="header-cta" href="booking.html">Book Your Tour</a>
+        </div>
+    </header>
+
+    <main id="tourDetail" data-tour-detail>
+        <section class="detail-hero">
+            <div class="detail-hero__copy reveal">
+                <p class="eyebrow" id="detailLocation">Addis Ababa</p>
+                <h1 id="detailTitle">Tour Details</h1>
+                <p id="detailSummary">Loading tour details...</p>
+                <div class="detail-meta">
+                    <span id="detailDuration"></span>
+                    <span id="detailPrice"></span>
+                    <span id="detailGroup"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section detail-layout">
+            <article class="detail-main reveal">
+                <img id="detailImage" src="../photo/photo2jpg.jpg" alt="Addis Ababa tour" loading="eager">
+                <h2>Tour overview</h2>
+                <p id="detailDescription"></p>
+                <h2>Highlights</h2>
+                <ul class="check-list" id="detailHighlights"></ul>
+            </article>
+
+            <aside class="booking-panel reveal">
+                <p class="eyebrow">Book this tour</p>
+                <h2 id="panelTitle">Ready to go?</h2>
+                <p>Send a booking request with your preferred date and group size. We will confirm availability and pickup details.</p>
+                <a class="btn btn--primary btn--full" id="detailBooking" href="booking.html">Book Your Tour</a>
+                <a class="btn btn--outline btn--full" id="detailWhatsApp" href="#" target="_blank" rel="noopener">Ask on WhatsApp</a>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <a class="brand brand--footer" href="../index.php">
+                    <span class="brand-mark">ET</span>
+                    <span>Ethio Tour</span>
+                </a>
+                <p>Professional Addis Ababa tours, day trips, and custom Ethiopia travel planning.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../category.php">Categories</a></li>
+                    <li><a href="place.html">Tours</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="contactus.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="mailto:tourandtravel@gmail.com">tourandtravel@gmail.com</a></li>
+                    <li><a href="tel:+251911223344">+251 911 223 344</a></li>
+                    <li>Asella, Ethiopia</li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Ethio Tour. All rights reserved.</p>
+    </footer>
+
+    <a class="whatsapp-float" href="#" data-whatsapp target="_blank" rel="noopener" aria-label="Book on WhatsApp">WA</a>
+</body>
+</html>
